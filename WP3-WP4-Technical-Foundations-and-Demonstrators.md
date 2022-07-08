@@ -29,3 +29,59 @@ Repository Link: [https://github.com/geo-engine/geoengine-ui](https://github.com
 As an additional way of interacting with the Geo Engine, the demonstrator can be accessed through a Python library.
 
 Repository Link: [https://github.com/geo-engine/geoengine-python](https://github.com/geo-engine/geoengine-python)
+
+
+### WP 4.3 - FAIR-DS Demonstrator: NFDI4Health
+
+The overall goal of this demonstrator is to reuse the current achievements of both NFDI (in particular, NFDI4Health) and the MII according to medical data structures, formats, ethical and legal requirements, and secondly, to combine these results with the Gaia-X FAIR Data Space.
+
+This demonstrator study aims to set up and apply an infrastructure to demonstrate cross-platform privacy-compliant analysis of distributed medical data without sharing it. Since the information is person-related and, thus, sensitive, we implement Personal Health Train (PHT), a distributed analytics infrastructure service for analysing health-domain data.
+
+
+
+
+The PHT workflow is analogous to a railway network. PHT workflow is shown in Figure 1. An analysis workflow is called a train (code) that sequentially runs from each train station (data source) until the final one is reached. The station-specific data is used to analyse some data at each station. The train is a container encapsulating the algorithms, i.e., the analysis script/program, and previously generated intermediate results, such as the classification model trained by other stations (taking their available data into account). The central station collects the analysis outputs in each train station. The code is independent of programming languages.
+
+## PHT Implementation 
+
+For further details about the PHT implementation (PADME), please access the link below:
+
+Website: [PADME](https://padme-analytics.de/)
+
+## Technical Documentation
+
+For further details about the PHT Technical Documentation, please access the link below:
+
+Website: https://docs.padme-analytics.de/
+
+## Metadata 
+
+[PHT Metadata Schema Specification 1.0 (padme-analytics.de)](https://schema.padme-analytics.de/)
+
+## PHT Presentation :
+
+[Slides](https://docs.google.com/presentation/d/19WoIMsX5xK7BYCuK4a9PpQPuvj696dFW/edit#slide=id.p1)
+
+## Main repository :
+
+https://gitlab.com/padme_eu
+
+## Deployed components on de.NBI :
+
+## Central components:
+
+[Station Registry](https://stationreg.pht.computational.bio/)
+
+[Central Service](https://center.pht.computational.bio/)
+
+[Harbor](https://harbor.pht.computational.bio/account/sign-in?redirect_url=%2Fharbor%2Fprojects) (Train Registry)
+
+[Keycloak](https://keycloak.pht.computational.bio/auth/)
+
+## Station components:
+
+[Station Software](https://station.pht.computational.bio/)	
+
+[FHIR Blaze](https://blaze.pht.computational.bio/)
+
+[MinIO Console](https://ui.minio.pht.computational.bio/login)
