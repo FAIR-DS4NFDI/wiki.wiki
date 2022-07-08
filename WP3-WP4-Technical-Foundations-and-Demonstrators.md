@@ -65,7 +65,7 @@ https://gitlab.com/padme_eu
 
 ## Deployed components on de.NBI :
 
-## Central components:
+# Central components:
 
 [Station Registry](https://stationreg.pht.computational.bio/)
 
@@ -75,7 +75,7 @@ https://gitlab.com/padme_eu
 
 [Keycloak](https://keycloak.pht.computational.bio/auth/)
 
-## Station components:
+# Station components:
 
 [Station Software](https://station.pht.computational.bio/)	
 
