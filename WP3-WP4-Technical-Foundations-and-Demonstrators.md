@@ -37,10 +37,7 @@ The overall goal of this demonstrator is to reuse the current achievements of bo
 
 This demonstrator study aims to set up and apply an infrastructure to demonstrate cross-platform privacy-compliant analysis of distributed medical data without sharing it. Since the information is person-related and, thus, sensitive, we implement Personal Health Train (PHT), a distributed analytics infrastructure service for analysing health-domain data.
 
-
-
-
-The PHT workflow is analogous to a railway network. PHT workflow is shown in Figure 1. An analysis workflow is called a train (code) that sequentially runs from each train station (data source) until the final one is reached. The station-specific data is used to analyse some data at each station. The train is a container encapsulating the algorithms, i.e., the analysis script/program, and previously generated intermediate results, such as the classification model trained by other stations (taking their available data into account). The central station collects the analysis outputs in each train station. The code is independent of programming languages.
+The PHT workflow is analogous to a railway network. An analysis workflow is called a train (code) that sequentially runs from each train station (data source) until the final one is reached. The station-specific data is used to analyse some data at each station. The train is a container encapsulating the algorithms, i.e., the analysis script/program, and previously generated intermediate results, such as the classification model trained by other stations (taking their available data into account). The central station collects the analysis outputs in each train station. The code is independent of programming languages.
 
 ## PHT Implementation 
 
