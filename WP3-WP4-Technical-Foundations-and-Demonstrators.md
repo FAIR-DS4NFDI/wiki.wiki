@@ -39,33 +39,33 @@ This demonstrator study aims to set up and apply an infrastructure to demonstrat
 
 The PHT workflow is analogous to a railway network. An analysis workflow is called a train (code) that sequentially runs from each train station (data source) until the final one is reached. The station-specific data is used to analyse some data at each station. The train is a container encapsulating the algorithms, i.e., the analysis script/program, and previously generated intermediate results, such as the classification model trained by other stations (taking their available data into account). The central station collects the analysis outputs in each train station. The code is independent of programming languages.
 
-## PHT Implementation 
+#### PHT Implementation 
 
 For further details about the PHT implementation (PADME), please access the link below:
 
 Website: [PADME](https://padme-analytics.de/)
 
-## Technical Documentation
+#### Technical Documentation
 
 For further details about the PHT Technical Documentation, please access the link below:
 
 Website: https://docs.padme-analytics.de/
 
-## Metadata 
+#### Metadata 
 
 [PHT Metadata Schema Specification 1.0 (padme-analytics.de)](https://schema.padme-analytics.de/)
 
-## PHT Presentation :
+#### PHT Presentation :
 
 [Slides](https://docs.google.com/presentation/d/19WoIMsX5xK7BYCuK4a9PpQPuvj696dFW/edit#slide=id.p1)
 
-## Main repository :
+#### Main repository :
 
 https://gitlab.com/padme_eu
 
-## Deployed components on de.NBI :
+### Deployed components on de.NBI :
 
-# Central components:
+#### Central components:
 
 [Station Registry](https://stationreg.pht.computational.bio/)
 
@@ -75,7 +75,7 @@ https://gitlab.com/padme_eu
 
 [Keycloak](https://keycloak.pht.computational.bio/auth/)
 
-# Station components:
+#### Station components:
 
 [Station Software](https://station.pht.computational.bio/)	
 
