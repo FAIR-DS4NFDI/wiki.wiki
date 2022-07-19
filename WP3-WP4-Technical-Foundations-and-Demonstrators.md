@@ -39,8 +39,8 @@ This demonstrator study aims to set up and apply an infrastructure to demonstrat
 
 The PHT workflow is analogous to a railway network. An analysis workflow is called a train (code) that sequentially runs from each train station (data source) until the final one is reached. This station-specific process is used to analyse some data at each station. The train is a container encapsulating the algorithms, i.e., the analysis script/program, and previously generated intermediate results, such as the classification model trained by other stations (taking their available data into account). The central station collects the analysis outputs in each train station. The code is independent of programming languages.
 
-#### Demonstrator Documentation
-[Link](https://docs.google.com/document/d/1YSCK5IhuuMlkwWm-3q05k-NV1BwfDMa5/edit)
+#### NFDI4Health Demonstrator Documentation
+[Documentation Link](https://docs.google.com/document/d/1YSCK5IhuuMlkwWm-3q05k-NV1BwfDMa5/edit)
 
 #### PHT Implementation 
 
