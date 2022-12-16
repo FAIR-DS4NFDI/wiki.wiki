@@ -30,6 +30,39 @@ As an additional way of interacting with the Geo Engine, the demonstrator can be
 
 Repository Link: [https://github.com/geo-engine/geoengine-python](https://github.com/geo-engine/geoengine-python)
 
+### WP 4.2 - FAIR-DS Demonstrator: Data Quality Assurance 
+
+The purpose of this demonstrator is to exhibit the use of decentralized task runners to perform automated quality control and data assurance within a commonly available or easliy provided environment. The demonstrator leverages the defined workflow management of the GitLab CI/CD to send sections of a user provided dataset to a cloud-based Kubernetes instance to perform quality assurance, by way of the [Frictionless Toolkit](https://frictionlessdata.io/) and automated statistical analysis. User authentication and secret management are handled by the GitLab instance. 
+
+The demonstrator consists of primarily of a python library, which contains all the code nesecary to run the analysis. Also provided are a publicly available GitLab repository, which contains a CI/CD script that automatically calls the library and can be customized to the user's use case, and a Docker Container that comes preinstalled with the library and all dependencies needed execute it. 
+
+The Gitlab framework is heavily leveraged, using the unit test reporting tools to inform the user of the status of the provided data and publishing a report hosted through the GitLab pages mechanism. 
+
+#### Python Library
+
+The core of the demonstrator is the python library. This package comes pre-installed in the docker container listed below 
+
+[Repository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/ap-4.2-data-validation-and-quality-assurance-demonstrator)
+
+#### Docker Container
+
+The Docker Container comes pre-installed with the demonstrator and all of the dependent libraries. 
+
+[Link](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/ap-4.2-data-validation-and-quality-assurance-demonstrator/container_registry/2585)
+
+#### Forkable Repository
+
+This repository contains a pre-configured version of the CI/CD script which will run the most recent version of the library. Users may fork this repository and assign their own runners to execute the code. Information on installing personal runners can be found [here](https://docs.gitlab.com/runner/).
+
+[Repository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/ap4.2-base-project)
+
+#### Example Projects
+
+A collection of example projects using publicly available datasets:
+
+- Abalone [Respository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/example-projects/abalone) | [Report](https://fair-ds.pages.rwth-aachen.de/ap-4-2-demonstrator/example-projects/abalone) 
+- Titanic [Repository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/example-projects/titanic) | [Report](https://fair-ds.pages.rwth-aachen.de/ap-4-2-demonstrator/example-projects/titanic/)
+
 
 ### WP 4.3 - FAIR-DS Demonstrator: NFDI4Health
 
