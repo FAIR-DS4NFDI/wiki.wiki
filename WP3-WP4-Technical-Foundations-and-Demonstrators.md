@@ -14,7 +14,7 @@ In the FAIR-DS context, Geo Engine adds new data connectors and cloud features t
 
 #### Geo Engine
 
-The core of the Geo Engine is written in Rust. It includes a variety of data sources and data processing operators. For FAIR-DS, a data connector to the CORE-Storage of the RDC was developed.
+The core of the Geo Engine is written in Rust. It includes a variety of data sources and data processing operators. For FAIR-DS, a data connector to the Aruna Object Storage of the RDC was developed.
 
 Repository Link: [https://github.com/geo-engine/geoengine](https://github.com/geo-engine/geoengine)
 
