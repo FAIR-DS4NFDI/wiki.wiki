@@ -103,7 +103,7 @@ https://git.rwth-aachen.de/padme-development
 
 ##### Central components:
 
-[Station Registry](https://stationreg.pht.computational.bio/)
+[Station Registry](https://web.station-registry.pht.computational.bio/)
 
 [Train Registry](https://repository.centralservice.pht.computational.bio/)
 
