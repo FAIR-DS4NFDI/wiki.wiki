@@ -97,7 +97,7 @@ Website: https://docs.padme-analytics.de/
 
 #### Main repository :
 
-https://git.rwth-aachen.de/padme-development
+[PADME Dev - GitLab](https://git.rwth-aachen.de/padme-development)
 
 #### Deployed components on de.NBI :
 
