@@ -79,7 +79,7 @@ The PHT workflow is analogous to a railway network. An analysis workflow is call
 
 For further details about the PHT implementation (PADME), please access the link below:
 
-Website: [PADME](https://padme-analytics.de/)
+Website: [PADME](https://portal.pht.computational.bio/)
 
 #### Technical Documentation
 
@@ -97,7 +97,7 @@ Website: https://docs.padme-analytics.de/
 
 #### Main repository :
 
-https://gitlab.com/padme_eu
+https://git.rwth-aachen.de/padme-development
 
 #### Deployed components on de.NBI :
 
@@ -105,16 +105,16 @@ https://gitlab.com/padme_eu
 
 [Station Registry](https://stationreg.pht.computational.bio/)
 
-[Central Service](https://center.pht.computational.bio/)
+[Train Registry](https://repository.centralservice.pht.computational.bio/)
 
-[Harbor](https://harbor.pht.computational.bio/account/sign-in?redirect_url=%2Fharbor%2Fprojects) (Train Registry)
+[Depot - Train Code Repository](https://depot.centralservice.pht.computational.bio/)
 
-[Keycloak](https://keycloak.pht.computational.bio/auth/)
+[Train Requester](https://requester.centralservice.pht.computational.bio/)
+
+[Train Creator](https://creator.centralservice.pht.computational.bio/)
+
+[Storehouse](https://storehouse.centralservice.pht.computational.bio/)
 
 ##### Station components:
 
-[Station Software](https://station.pht.computational.bio/)	
-
-[FHIR Blaze](https://blaze.pht.computational.bio/)
-
-[MinIO Console](https://ui.minio.pht.computational.bio/login)
+[Station Software](https://web.stationsoftware.pht.computational.bio/)	
