@@ -7,11 +7,11 @@
 - **Impact:** Contribute to a pioneering initiative, setting new standards in data accessibility, interoperability, and utility.
 
 ### What We're Looking For
-- Enhancements to **existing FAIR Data Spaces demonstrators**
+- Enhancements to **existing [FAIR Data Spaces demonstrators](#Welcome-to-the-wiki-of-work-packages-3-and-4!)**
 - **New solutions** addressing challenges at the nexus of research and industry
 
 ### 📅 Deadline: May 7th
-Don’t miss this chance to be at the forefront of data innovation. For submission details, refer to the tender documentation.
+Don’t miss this chance to be at the forefront of data innovation. For submission details, refer to the [tender documentation](https://www.deutsche-evergabe.de/Dashboards/dashboard_off/8d873b70-d5e1-47bf-8cee-ad96d59981b3).
 
 Join us in forging the path to a smarter, more connected data future. 🚀
 
