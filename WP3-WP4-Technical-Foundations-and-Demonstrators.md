@@ -1,4 +1,24 @@
-### Welcome to the wiki of work package 3 and 4!
+## 🌟 **Special Invitation for SMEs: Innovate with FAIR Data Spaces**
+
+**Embrace the opportunity** to lead in the digital frontier! **FAIR Data Spaces** project is calling for proposals to expand the project, pushing the boundaries of data management and collaboration between industry and research.
+
+- **Budget:** Secure €60,000 to bring your visionary demonstrator to life.
+- **Visibility:** Showcase your innovation within a network of esteemed industry and research partners.
+- **Impact:** Contribute to a pioneering initiative, setting new standards in data accessibility, interoperability, and utility.
+
+### What We're Looking For
+- Enhancements to **existing FAIR Data Spaces demonstrators**
+- **New solutions** addressing challenges at the nexus of research and industry
+
+### 📅 Deadline: May 7th
+Don’t miss this chance to be at the forefront of data innovation. For submission details, refer to the tender documentation.
+
+Join us in forging the path to a smarter, more connected data future. 🚀
+
+___
+___
+
+### Welcome to the wiki of work packages 3 and 4!
 
 ## WP 4 - FAIR Data Space Demonstrators
 
