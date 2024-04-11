@@ -88,11 +88,11 @@ A collection of example projects using publicly available datasets:
 - Titanic [Repository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/example-projects/titanic) | [Report](https://fair-ds.pages.rwth-aachen.de/ap-4-2-demonstrator/example-projects/titanic/)
 
 
-### WP 4.3 - FAIR-DS Demonstrator: NFDI4Health
-
-The overall goal of this demonstrator is to reuse the current achievements of both NFDI (in particular, NFDI4Health) and the MII according to medical data structures, formats, ethical and legal requirements, and secondly, to combine these results with the Gaia-X FAIR Data Space.
+### WP 4.3 - FAIR-DS Demonstrator: Cross-Platform FAIR Data Analysis
 
 This demonstrator study aims to set up and apply an infrastructure to demonstrate cross-platform privacy-compliant analysis of distributed medical data without sharing it. Since the information is person-related and, thus, sensitive, we implement Personal Health Train (PHT), a distributed analytics infrastructure service for analysing health-domain data.
+
+The overall goal of this demonstrator is to reuse the current achievements of both NFDI (in particular, NFDI4Health) and the MII according to medical data structures, formats, ethical and legal requirements, and secondly, to combine these results with the Gaia-X FAIR Data Space.
 
 The PHT workflow is analogous to a railway network. An analysis workflow is called a train (code) that sequentially runs from each train station (data source) until the final one is reached. This station-specific process is used to analyse some data at each station. The train is a container encapsulating the algorithms, i.e., the analysis script/program, and previously generated intermediate results, such as the classification model trained by other stations (taking their available data into account). The central station collects the analysis outputs in each train station. The code is independent of programming languages.
 
