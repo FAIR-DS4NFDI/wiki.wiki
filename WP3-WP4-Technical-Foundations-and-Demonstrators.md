@@ -50,6 +50,10 @@ As an additional way of interacting with the Geo Engine, the demonstrator can be
 
 Repository Link: [https://github.com/geo-engine/geoengine-python](https://github.com/geo-engine/geoengine-python)
 
+#### Contact
+
+For further information on the WP 4.1 demonstrator, you can contact the [lead developer](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/dbs/team/personenseiten/nikolaus-glombiewski).
+
 ### WP 4.2 - FAIR-DS Demonstrator: Data Quality Assurance 
 
 The purpose of this demonstrator is to exhibit the use of decentralized task runners to perform automated quality control and data assurance within a commonly available or easliy provided environment. The demonstrator leverages the defined workflow management of the GitLab CI/CD to send sections of a user provided dataset to a cloud-based Kubernetes instance to perform quality assurance, by way of the [Frictionless Toolkit](https://frictionlessdata.io/) and automated statistical analysis. User authentication and secret management are handled by the GitLab instance. 
