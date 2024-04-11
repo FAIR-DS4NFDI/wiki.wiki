@@ -16,6 +16,15 @@ Don’t miss this chance to be at the forefront of data innovation. For submissi
 Join us in forging the path to a smarter, more connected data future. 🚀
 
 ___
+### Contact
+You can find a description of existing [FAIR Data Spaces demonstrators](#Welcome-to-the-wiki-of-work-packages-3-and-4!) below. If you wish to contact the developers, please use the contact information provided in the following links:
+
+WP 4.1 - NFDI4Biodiversity: [Nikolaus Glombiewski](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/dbs/team/personenseiten/nikolaus-glombiewski)
+
+WP 4.2 - Data Quality Assurance:
+
+WP 4.3 - Cross-Platform FAIR Data Analysis: 
+
 ___
 
 ### Welcome to the wiki of work packages 3 and 4!
