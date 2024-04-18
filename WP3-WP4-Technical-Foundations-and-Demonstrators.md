@@ -98,6 +98,7 @@ A collection of example projects using publicly available datasets:
 
 
 ### WP 4.3 - FAIR-DS Demonstrator: Cross-Platform FAIR Data Analysis
+Contact: yeliz.ucer.yediel@fit.frauhofer.de
 
 This demonstrator study aims to set up and apply an infrastructure to demonstrate cross-platform privacy-compliant analysis of distributed medical data without sharing it. Since the information is person-related and, thus, sensitive, we implement Personal Health Train (PHT), a distributed analytics infrastructure service for analysing health-domain data.
 
