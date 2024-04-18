@@ -119,6 +119,32 @@ Website: [PADME](https://portal.pht.computational.bio/)
 For further details about the PHT Technical Documentation, please access the link below:
 
 Website: https://docs.padme-analytics.de/
+These are easy to use How-to Documents that will guide to dive into our demonstrator environment. 
+
+If you would like to support with a Data Provider Role and take part in Federated Learning use cases please see:
+How to: Initial Station Setup 
+https://docs.padme-analytics.de/en/how-to/initial-station-setup 
+How to Use: Station Registry 
+https://docs.padme-analytics.de/en/how-to/station-registry 
+How to Use: Station Software 
+https://docs.padme-analytics.de/en/how-to/StationSoftware  
+
+If you would like to support with an Analytics/Federated Algorithm Development Role and execute your code in Federated Architecture, please see:
+
+Converting Centralized Learning to Federated Learning and to a PHT Train 
+https://docs.padme-analytics.de/en/how-to/centralized-to-federated-to-pht 
+
+How to: Sign Train Images 
+https://docs.padme-analytics.de/en/how-to/sign-train-images 
+
+How to Use: Train Creator 
+https://docs.padme-analytics.de/en/how-to/train-creator 
+
+How to Use: Train Requester 
+https://docs.padme-analytics.de/en/how-to/train-requester 
+
+Development Environment Setup 
+https://docs.padme-analytics.de/en/internal/getting-started/dev-env-setup 
 
 #### Metadata 
 
