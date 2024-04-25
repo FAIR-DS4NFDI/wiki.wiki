@@ -21,7 +21,7 @@ You can find a description of existing [FAIR Data Spaces demonstrators](#Welcome
 
 WP 4.1 - NFDI4Biodiversity: [Nikolaus Glombiewski](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/dbs/team/personenseiten/nikolaus-glombiewski)
 
-WP 4.2 - Data Quality Assurance:
+WP 4.2 - Data Quality Assurance: [Jonathan Hartman](hartman@itc.rwth-aachen.de)
 
 WP 4.3 - Cross-Platform FAIR Data Analysis: 
 
@@ -96,6 +96,9 @@ A collection of example projects using publicly available datasets:
 - Abalone [Respository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/example-projects/abalone) | [Report](https://fair-ds.pages.rwth-aachen.de/ap-4-2-demonstrator/example-projects/abalone) 
 - Titanic [Repository](https://git.rwth-aachen.de/fair-ds/ap-4-2-demonstrator/example-projects/titanic) | [Report](https://fair-ds.pages.rwth-aachen.de/ap-4-2-demonstrator/example-projects/titanic/)
 
+#### Contact
+
+For futher information of the AP4.2 Demonstrator, or for any related queries, please feel free to reach out to [Jonathan Hartman](hartman@itc.rwth-aachen.de).
 
 ### WP 4.3 - FAIR-DS Demonstrator: Cross-Platform FAIR Data Analysis
 Contact: yeliz.ucer.yediel@fit.fraunhofer.de
