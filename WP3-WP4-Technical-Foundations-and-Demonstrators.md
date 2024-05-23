@@ -23,7 +23,7 @@ WP 4.1 - NFDI4Biodiversity: [Nikolaus Glombiewski](https://www.uni-marburg.de/de
 
 WP 4.2 - Data Quality Assurance: [Jonathan Hartman](hartman@itc.rwth-aachen.de)
 
-WP 4.3 - Cross-Platform FAIR Data Analysis: 
+WP 4.3 - Cross-Platform FAIR Data Analysis: [yeliz.ucer.yediel@fit.fraunhofer.de](mailto:yeliz.ucer.yediel@fit.fraunhofer.de)
 
 ___
 
