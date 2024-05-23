@@ -19,6 +19,8 @@ ___
 ### Contact
 You can find a description of existing [FAIR Data Spaces demonstrators](#Welcome-to-the-wiki-of-work-packages-3-and-4!) below. If you wish to contact the developers, please use the contact information provided in the following links:
 
+WP 3 - Technical Foundations [Sebastian Beyvers](sebastian.beyvers@cb.jlug.de)
+
 WP 4.1 - NFDI4Biodiversity: [Nikolaus Glombiewski](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/dbs/team/personenseiten/nikolaus-glombiewski)
 
 WP 4.2 - Data Quality Assurance: [Jonathan Hartman](hartman@itc.rwth-aachen.de)
@@ -27,13 +29,37 @@ WP 4.3 - Cross-Platform FAIR Data Analysis: [Yeliz Ucer Yediel](yeliz.ucer.yedie
 
 ___
 
-### Welcome to the wiki of work packages 3 and 4!
+# Welcome to the wiki of work packages 3 and 4!
+
+## WP 3 - Technical Foundations
+
+The technical foundations for FAIR-DS focus on a decentralized, cloud-native infrastructure for the deployment of workloads and demonstrators as well as data storage. The core technology for deployment of workloads is based on modern containerized infrastructure orchestrated via Kubernetes. For this purpose, cloud resources provided by the German Network for Bioinformatics [de.NBI](https://www.denbi.de/) are used.
+
+### Technologies:
+
+- **Workload deployments**: [Kubernetes](https://kubernetes.io/) (containers) and [OpenStack](https://www.openstack.org/) (virtual machines)
+- **Storage**: [Ceph](https://ceph.io/en/) and S3
+- **CI/CD**: [FluxCD](https://fluxcd.io/) (K8s), GitLab Runners, GitHub Actions
+
+### Storage Infrastructure
+
+While workloads are primarily orchestrated via containers on Kubernetes, data storage is orchestrated by a custom distributed storage engine developed primarily as a collaborative effort for the Research Data Commons (RDC) by NFDI4Biodiversity and NFDI4Microbiota, called **Aruna**.
+
+#### Aruna
+
+- Web / Documentation: https://aruna-storage.org
+- Repository Link: [https://github.com/ArunaStorage/aruna](https://github.com/ArunaStorage/aruna)
+
+Aruna is the core component of the data storage architecture. It is written in Rust and consists of two main components:
+A so-called data proxy that connects to various existing storage solutions (S3, file system, etc.) and makes them accessible through a common S3-compatible interface, allowing easy integration into existing infrastructures and workflows. Data proxies are sovereign gatekeepers over their data and integrate a dedicated policy and authorization system. 
+
+The second component is a distributed server component that integrates a global data catalog with metadata indexing all registered records for all proxy locations. This enables the server components to orchestrate data exchange and synchronization with internal and external data consumers and processing workflows. The server also includes its own authentication and authorization system that can ease the burden of integrating full-featured IAM into proxies, simplifying their integration and necessary configuration. The Server components are also gateways to other data spaces via EDC and IDSA compatible interfaces.  
 
 ## WP 4 - FAIR Data Space Demonstrators
 
 ### WP 4.1 - FAIR-DS Demonstrator: NFDI4Biodiversity
 
-This demonstrator is part of the Research Data Commons (RDC) architecture. 
+This demonstrator is part of the RDC architecture. 
 An important goal in the development of the RDC is to provide a cloud-based technical infrastructure, which allows users to collaborate in data exploration tasks. Data handled in the demonstrator is vector and raster data, originating from the NFDI4Biodiversity use cases. Example data sets from the NFDI4Biodiversity data domain include animal observations as well as satellite images.
 
 The main software component of this demonstrator is Geo Engine, a cloud-based research environment for spatio-temporal data processing. 
