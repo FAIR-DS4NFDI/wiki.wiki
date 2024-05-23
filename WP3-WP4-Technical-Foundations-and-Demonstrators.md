@@ -19,13 +19,13 @@ ___
 ### Contact
 You can find a description of existing [FAIR Data Spaces demonstrators](#Welcome-to-the-wiki-of-work-packages-3-and-4!) below. If you wish to contact the developers, please use the contact information provided in the following links:
 
-WP 3 - Technical Foundations [Sebastian Beyvers](sebastian.beyvers@cb.jlug.de)
+WP 3 - Technical Foundations [Sebastian Beyvers](mailto:sebastian.beyvers@cb.jlug.de)
 
 WP 4.1 - NFDI4Biodiversity: [Nikolaus Glombiewski](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/dbs/team/personenseiten/nikolaus-glombiewski)
 
-WP 4.2 - Data Quality Assurance: [Jonathan Hartman](hartman@itc.rwth-aachen.de)
+WP 4.2 - Data Quality Assurance: [Jonathan Hartman](mailto:hartman@itc.rwth-aachen.de)
 
-WP 4.3 - Cross-Platform FAIR Data Analysis: [Yeliz Ucer Yediel](yeliz.ucer.yediel@fit.fraunhofer.de)
+WP 4.3 - Cross-Platform FAIR Data Analysis: [Yeliz Ucer Yediel](mailto:yeliz.ucer.yediel@fit.fraunhofer.de)
 
 ___
 
