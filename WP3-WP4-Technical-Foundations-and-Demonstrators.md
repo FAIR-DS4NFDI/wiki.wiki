@@ -1,4 +1,4 @@
-### Contact
+### Contact Information for WP 3 / 4 
 You can find a description of existing [FAIR Data Spaces demonstrators](#Welcome-to-the-wiki-of-work-packages-3-and-4!) below. If you wish to contact the developers, please use the contact information provided in the following links:
 
 WP 3 - Technical Foundations [Sebastian Beyvers](mailto:sebastian.beyvers@cb.jlug.de)
